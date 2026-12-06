@@ -244,6 +244,8 @@ internal static partial class Program
         { legacy.Save(bytes=>stored=bytes); using var loaded=new AuthKeyPair(); loaded.Load(stored); Check(loaded.Modulus.SequenceEqual(legacy.Modulus),"H004 PEM persistence"); }
         await RevisionTests();
         await JavaClientGoldenTests();
-        Console.WriteLine($"PASS: {passed} assertions (crypto, signature tamper, segmented upload/download, schemas, receipt, EBICS 3.0.2 revisions)");
+        await EdgeCaseTests();
+        await AdministrationEdgeCaseTests();
+        Console.WriteLine($"PASS: {passed} assertions (crypto, signature tamper, segmented upload/download, schemas, receipt, EBICS 3.0.2 revisions, Java client cross-check, edge cases)");
     }
 }
