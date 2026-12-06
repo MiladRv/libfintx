@@ -1,0 +1,32 @@
+<urn:ebicsNoPubKeyDigestsRequest xmlns:ds="http://www.w3.org/2000/09/xmldsig#" xmlns:urn="urn:org:ebics:H005" Revision="1" Version="H003">
+  <urn:header authenticate="true">
+    <urn:static>
+      <urn:HostID>HOST1</urn:HostID>
+      <urn:Nonce>FDAF172B474AA8639733D63B587D4E7E</urn:Nonce>
+      <urn:Timestamp>2026-12-06T12:33:00.201+03:30</urn:Timestamp>
+      <urn:PartnerID>PARTNER1</urn:PartnerID>
+      <urn:UserID>USER1</urn:UserID>
+      <urn:Product Language="de">EBICS Java Client</urn:Product>
+      <urn:OrderDetails>
+        <urn:AdminOrderType>HPB</urn:AdminOrderType>
+      </urn:OrderDetails>
+      <urn:SecurityMedium>0000</urn:SecurityMedium>
+    </urn:static>
+    <urn:mutable></urn:mutable>
+  </urn:header>
+  <urn:AuthSignature>
+    <ds:SignedInfo>
+      <ds:CanonicalizationMethod Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"></ds:CanonicalizationMethod>
+      <ds:SignatureMethod Algorithm="http://www.w3.org/2001/04/xmldsig-more#rsa-sha256"></ds:SignatureMethod>
+      <ds:Reference URI="#xpointer(//*[@authenticate='true'])">
+        <ds:Transforms>
+          <ds:Transform Algorithm="http://www.w3.org/TR/2001/REC-xml-c14n-20010315"></ds:Transform>
+        </ds:Transforms>
+        <ds:DigestMethod Algorithm="http://www.w3.org/2001/04/xmlenc#sha256"></ds:DigestMethod>
+        <ds:DigestValue>IfCHhTZZRfblo9dDZUcjru+DQvxTI/9Vu+sclYvnpfw=</ds:DigestValue>
+      </ds:Reference>
+    </ds:SignedInfo>
+    <ds:SignatureValue>NkUx/K/f9M/3DB31Xq7vVDa5XMvBNOV4wfGyhpTfkWCjDkowle94ZcvJ/XltvGXUhPTK9pwB1VRO9Vl0CSNfkjHuR1AAfViftwQupdZpEy912wPtvj3EZm3F5yBg/59fD/3QlyoWeGPOgX3b1Aa9b6Ggc3Cuie0A0zhvfcpLpROyF3yYu+z2oFMwIfsvxs4IR4N7NAk4YrV1y+3LL7TmyVRWxw3GY5YaGtwmXtahb7Shc9bqW4MCZWYxqvUAqd48z0aPpkEoSkV+AwZJoqB6aUK9rExh0gc0iV5MLyjTooL78ZF/Tbpa/Wj2WDGpGgt/cPBLE7WQR7TRUD1bM7+RGg==</ds:SignatureValue>
+  </urn:AuthSignature>
+  <urn:body></urn:body>
+</urn:ebicsNoPubKeyDigestsRequest>

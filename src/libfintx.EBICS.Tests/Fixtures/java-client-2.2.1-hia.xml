@@ -1,0 +1,20 @@
+<ebicsUnsecuredRequest xmlns="urn:org:ebics:H005" Revision="1" Version="H003">
+  <header authenticate="true">
+    <static>
+      <HostID>HOST1</HostID>
+      <PartnerID>PARTNER1</PartnerID>
+      <UserID>USER1</UserID>
+      <Product Language="de">EBICS Java Client</Product>
+      <OrderDetails>
+        <AdminOrderType>HIA</AdminOrderType>
+      </OrderDetails>
+      <SecurityMedium>0000</SecurityMedium>
+    </static>
+    <mutable></mutable>
+  </header>
+  <body>
+    <DataTransfer>
+      <OrderData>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</OrderData>
+    </DataTransfer>
+  </body>
+</ebicsUnsecuredRequest>

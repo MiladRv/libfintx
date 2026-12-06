@@ -1,0 +1,20 @@
+<ebicsUnsecuredRequest xmlns="urn:org:ebics:H005" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" Revision="1" Version="H003">
+  <header authenticate="true">
+    <static>
+      <HostID>HOST1</HostID>
+      <PartnerID>PARTNER1</PartnerID>
+      <UserID>USER1</UserID>
+      <Product Language="de">EBICS Java Client</Product>
+      <OrderDetails>
+        <AdminOrderType>INI</AdminOrderType>
+      </OrderDetails>
+      <SecurityMedium>0000</SecurityMedium>
+    </static>
+    <mutable></mutable>
+  </header>
+  <body>
+    <DataTransfer>
+      <OrderData>eNrtlkuTmzgUhff5FV2ZZafCyxg71d014o1tYUCAwTsMWLwMNgYL8+tjx6lkpjOzTc1iduK7p65Uukd1eEE5rqOub1Or3y3T67pN0laOuuhpOFT1+fVj1nXHLxRFCPmc7vL4/LlpMYVomv34UHxJ/i4i3DcFS9M0Rc+pmyY55/iPj28fnp5e3m1m1Pvmzm+V5Pwl4On5fecH+clQvyvSuDOjQ/omma8eUhzm05P0KiufntavimhI6NOT8uB/pkN0OFbp57y+RFWevFD/0ORdfyltu3yfx1GXvkHDUDVZkkQgYUAMEWBDd6iOOQr71h6BKeLylJW5Nie0COyzCmTRhfaEyCCUfduWZeD7Hu0j6CorCEoNMJ4iZlByFG+QCwBFbPoiaKDo+RLyTBcimxg4XCybrZFdYhPYpahm33t4YpVqahdrQ7U6VH1yUM/RxiZ6FpuwCAdYABbKJYGyRzZ3Nr5jxe8/G8ZKDgGtSeikIWPHybZyuycPgIkhygTc60vQ3O7VloQlf6Z9UmrhsmCC53DOpMDxno25D87KTITMduW0lxHvKn9yUuFeqICt4gPqEUj9zjmU80W+O8619bHucRHWe1W7biqpX5wWqbypcFSfMsGawKvbSj0YFcyD2Fqh5xHp4HBaLAY2zgkWrwgx0XlN7Cmjqa7dzLeGnnmc3HOxHMQiHtVpMjuw1MZFnn8M1MIZYOQi1/MLTWizVuc3UjFGnAMXQl4Sp6z5Pl+Q62VKMGNo4rzg0u2QVMwJ5oFVNJmgqunFOwXuCvCcyacFuy/iucyRgS8n7nlf7vZSNzllDL91K9arvHFZOdHaqSz2qoxHY9E62dUlns9GwthO/dDwMtvaasnOtnYAQxEArcBYv9y8LE7Hx1x1ByqiC2Rg69SdQ3LzhEOvxdt6iZEEUPj/7P4Ts1MIDpX720wM4kyhngPVMtNudp3OFsMuOj/PjtMFKhLFbJ+3TuOnpe/+7neOJJHeC0mUclMaEuXhpUoEhEg4NJYkFEXb0wGxifSoWTfTyABvwXt/SeThr5un4JgrR8IltbjipKRN6SY+dYFPbQb3aqhhLS180z8BmtezA9AEZz9cFuIaNPRoTZ2iuZRc4SyRXqOYO9rbMXS8KRxny1NLXLDpJDC6fbxKtrKKqSsTZoEqm6aZRDa+kMQIL77FFgbJ+X7Qpzg1hIoHe0fd+rVjXzNtbRd5vqKHM79F+pjVM8azy9bWsBCqx1mStdS8jHBR+AFecu6UUiu0Slh2oavxKOysDTaofrOfHmLpOR5ZSYeyvbPtQshmHbYUmW6MQDBDh6sG3pRmRs4VxqwWx5M6RGzHBvWEpgQ0W+8Dqp/DoMHByLJlcixTOL+wSsHUATVuNswlRkpWlCpnsX1zRa7+I//+GnKPxKV+idyf8eyn7Tlv6jdA0/wL9Qu+Rzn1L1n+YkVtV6etIb9ZwHHNWyi/UD/ZXeGdvy2/BfYL9f3rwy8df/yKvH0FKT3V0A==</OrderData>
+    </DataTransfer>
+  </body>
+</ebicsUnsecuredRequest>
